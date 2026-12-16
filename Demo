@@ -1,0 +1,68 @@
+Experiment 1
+mkdir MyProject
+cd MyProject
+git init
+echo "Hello Git" > hello.txt
+git status
+git add hello.txt
+git status
+git commit -m "Add hello file"
+
+  Experiment 2
+  mkdir project2
+cd project2
+git init
+echo "This is the master branch" > file.txt
+git add file.txt
+git commit -m "Initial commit"
+git branch -M master
+git branch feature-branch
+git checkout feature-branch
+echo "This change is made in feature branch" >> file.txt
+git add file.txt
+git commit -m "Added feature branch changes"
+git checkout master
+git merge feature-branch
+type file.txt
+git branch
+
+    Experiment 3
+mkdir project3
+cd project3
+git init
+echo "Initial content" > file.txt
+git add file.txt
+git commit -m "Initial commit"
+git branch feature-branch
+git checkout feature-branch
+echo "New feature changes" >> file.txt
+git stash
+git checkout master
+git checkout feature-branch
+git stash pop
+git status
+type file.txt
+
+      Experiment 4
+mkdir project4
+cd project4
+git clone <repository-URL>
+cd <repository-folder>
+git remote -v
+git status
+echo "This is a text file created after cloning the repository" > file.txt
+type file.txt
+git add file.txt
+git commit -m "Add text file"
+git status
+
+        Experiment 5
+mkdir project5
+cd project5
+git clone <repository-URL>
+cd <repository-folder>
+git branch
+git fetch origin
+git branch
+git fetch origin/main
+git status
