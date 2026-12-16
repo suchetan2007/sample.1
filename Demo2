@@ -1,0 +1,89 @@
+Experiment 10
+mkdir project10
+cd project10
+git init
+
+git config user.name "JohnDoe"
+git config user.email "johndoe@example.com"
+
+set GIT_AUTHOR_DATE=2025-03-10T10:00:00
+set GIT_COMMITTER_DATE=2025-03-10T10:00:00
+echo First commit > file.txt
+git add file.txt
+git commit -m "First commit"
+
+set GIT_AUTHOR_DATE=2025-06-15T10:00:00
+set GIT_COMMITTER_DATE=2025-06-15T10:00:00
+echo Second commit >> file.txt
+git add file.txt
+git commit -m "Second commit"
+
+set GIT_AUTHOR_DATE=2025-10-20T10:00:00
+set GIT_COMMITTER_DATE=2025-10-20T10:00:00
+echo Third commit >> file.txt
+git add file.txt
+git commit -m "Third commit"
+
+git log --author="JohnDoe" --since="2025-01-01" --until="2025-12-31"
+
+        Experiment 11
+mkdir project11
+cd project11
+git init
+
+git config user.name "John Doe"
+git config user.email "johndoe@example.com"
+
+echo First commit > file.txt
+git add file.txt
+git commit -m "First commit"
+
+echo Second commit >> file.txt
+git add file.txt
+git commit -m "Second commit"
+
+echo Third commit >> file.txt
+git add file.txt
+git commit -m "Third commit"
+
+echo Fourth commit >> file.txt
+git add file.txt
+git commit -m "Fourth commit"
+
+echo Fifth commit >> file.txt
+git add file.txt
+git commit -m "Fifth commit"
+
+echo Sixth commit >> file.txt
+git add file.txt
+git commit -m "Sixth commit"
+
+git log -5
+
+          Experiment 12
+mkdir project12
+cd project12
+git init
+
+git config user.name "John Doe"
+git config user.email "johndoe@example.com"
+
+echo Initial content > file.txt
+git add file.txt
+git commit -m "Initial commit"
+
+echo First change > file.txt
+git add file.txt
+git commit -m "First change"
+
+echo Second change > second.txt
+git add second.txt
+git commit -m "Second change"
+
+git log --oneline
+
+git revert abc123
+
+git log --oneline
+
+dir
