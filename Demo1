@@ -1,0 +1,56 @@
+Experiment 6
+mkdir project6
+cd project6
+git init
+git branch -M master
+echo "Initial content" > file.txt
+git add file.txt
+git commit -m "Initial commit"
+git branch feature-branch
+git checkout feature-branch
+echo "Feature changes" >> file.txt
+git add file.txt
+git commit -m "Added feature changes"
+git checkout master
+git merge feature-branch
+git status
+
+   Experiment 7
+mkdir project7
+cd project7
+git init
+echo "Initial project" > file.txt
+git add file.txt
+git commit -m "Initial commit"
+git tag v1.0
+git tag
+git show v1.0
+
+             Experiment 8
+mkdir project8
+cd project8
+git init
+git branch -M master
+git config user.name "Name"
+git config user.email "email"
+echo "Initial content" > file.txt
+git add file.txt
+git commit -m "Initial commit"
+git branch source-branch
+git checkout source-branch
+echo "Change 1" > change1.txt
+git add change1.txt
+git commit -m "Change 1"
+git checkout master
+git cherry-pick <commit-ID>
+git status
+
+      Experiment 9
+mkdir project9
+cd project9
+git init
+echo "First file" > file.txt
+git add file.txt
+git commit -m "Initial commit"
+git log --oneline
+git show <commit-ID>
